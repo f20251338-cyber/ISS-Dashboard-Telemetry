@@ -72,8 +72,10 @@ const currentRecords =
   <tbody>
     {currentRecords.map((item, index) => (
       <tr key={index}
-      className={index === 0 ? "font-bold" : ""}
-      className={index % 2 === 0 ? "bg-yellow-300 text-black" : "bg-black"}
+      className={
+        (index === 0 ? "font-bold" : "") +
+      (index % 2 === 0 ? "bg-yellow-300 text-black" : "bg-black")
+    }
       >
          <td className="border border-blue-500 p-2 text-red-500">
         {(currentPage - 1) * 10 + index + 1})-
