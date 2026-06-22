@@ -73,8 +73,8 @@ const currentRecords =
     {currentRecords.map((item, index) => (
       <tr key={index}
       className={
-        (index === 0 ? "font-bold" : "") +
-      (index % 2 === 0 ? "bg-yellow-300 text-black" : "bg-black")
+        (index === 0 ? "font-bold " : "") +
+      (index % 2 === 0 ? "bg-yellow-300 text-black" : "text-white bg-black")
     }
       >
          <td className="border border-blue-500 p-2 text-red-500">
